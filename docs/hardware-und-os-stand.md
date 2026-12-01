@@ -40,14 +40,19 @@ Aktuelle Owner-Bestätigung der Rollen und bedingte Pi-5-Zuweisung: [Hardware-In
 ### RK3588-Rechner
 
 - 8 GB RAM.
-- Rolle: eigene Hermes-Agent-Instanz fuer CJ, ohne Modell-Backend.
+- Rolle: eigene Hermes-Agent-Instanz für CJ, ohne Modell-Backend.
 - Ubuntu 22.04 bleibt installiert.
-- Grund: vorinstallierte und zusaetzlich installierte Tools fuer die Rockchip-NPU.
-- NPU bleibt Pruefkontext fuer Spezialaufgaben, keine gesetzte LLM-Beschleunigung.
+- Grund: vorinstallierte und zusätzlich installierte Tools für die Rockchip-NPU.
+- NPU bleibt Prüfkontext für Spezialaufgaben, keine gesetzte LLM-Beschleunigung.
+
+### HP EliteBook 830 G6 (Josie)
+
+- 32 GB RAM, Xubuntu 26.04 LTS.
+- Lokale Runtimes **Llama.app + Kolibri**; Default-Profil = Josie.
 
 ### Pi 5 8 GB
 
-- Frühere Rolle: Orchestrator fuer die selbstgebaute Paperclip-Alternative mit eigenem Agentic-Layer und CJ-CEO-Struktur. Owner-Korrektur 2026-10-07: Wenn CJ als Company erstellt wird, ist die Pi-5-Rolle offen; keine feste Zuweisung daraus ableiten.
+- Frühere Rolle: Orchestrator fuer die selbstgebaute Paperclip-Alternative mit eigenem Agentic-Layer und CJ-CEO-Struktur. Owner-Korrektur 2026-10-07: Wenn CJ als Company erstellt wird, ist die Pi-5-Rolle offen; keine feste Zuweisung daraus ableiten. Aktuell: **EXO-Cluster-Verbund als Verwaltung/Non-Worker** (siehe [ki-netzwerk-exo-cluster-richtung.md](ki-netzwerk-exo-cluster-richtung.md)).
 - 8 GB RAM.
 - Kein Modellrunner unter aktueller RAM-Regel.
 
