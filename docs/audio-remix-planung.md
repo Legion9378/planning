@@ -2,7 +2,8 @@
 
 ## Private Remix-Projekte
 
-**Status:** Geplant für private Nutzung
+**Status (Owner-Entscheidung 09.12.2026): Musikbereich insgesamt stillgelegt.** Das umfasst diese private Audio-Remix-Planung und die bisherigen/aktuellen Musiktests auf dem HP: keine weiteren Tests, Modellläufe oder Umsetzung in diesem Bereich starten. Wiederaufnahme erst nach erneuter Entscheidung, wenn stärkere Hardware oder ein für die Musikaufgaben tatsächlich geeigneter Grafikbeschleuniger verfügbar ist. Die nachfolgenden Ideen sind historischer Planungsstand, **kein aktiver Umsetzungsauftrag**. Diese Dokumentation stoppt oder deaktiviert keine laufenden Dienste; bei der lesenden Prüfung am 09.12. wurden keine Prozesse mit den geprüften Musik-/Remix-Stichworten gefunden.
+
 **Zweck:** Kreativ-Projekte zur Musikbearbeitung und Genre-Transformation
 
 ### Anwendungs-Szenarien

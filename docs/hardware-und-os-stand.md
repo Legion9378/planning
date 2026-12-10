@@ -52,7 +52,7 @@ Aktuelle Owner-Bestätigung der Rollen und bedingte Pi-5-Zuweisung: [Hardware-In
 
 ### Pi 5 8 GB
 
-- Frühere Rolle: Orchestrator fuer die selbstgebaute Paperclip-Alternative mit eigenem Agentic-Layer und CJ-CEO-Struktur. Owner-Korrektur 2026-10-07: Wenn CJ als Company erstellt wird, ist die Pi-5-Rolle offen; keine feste Zuweisung daraus ableiten. Aktuell: **EXO-Cluster-Verbund als Verwaltung/Non-Worker** (siehe [ki-netzwerk-exo-cluster-richtung.md](ki-netzwerk-exo-cluster-richtung.md)).
+- Frühere Rolle: Orchestrator fuer die selbstgebaute Paperclip-Alternative mit eigenem Agentic-Layer und CJ-CEO-Struktur. Owner-Korrektur 2026-10-07 hatte die Pi-5-Rolle noch bedingt offengelassen. **Neu bestaetigt am 09.12.2026:** Pi 5 soll EXO-Cluster-Koordinator/Verwalter (Non-Worker) werden; keine Aussage ueber bereits eingerichteten oder laufenden EXO-Betrieb. Massgeblich ist [Hardware-Info KI-Netzwerk](hardware-info-ki-netzwerk.md).
 - 8 GB RAM.
 - Kein Modellrunner unter aktueller RAM-Regel.
 
@@ -65,11 +65,11 @@ Aktuelle Owner-Bestätigung der Rollen und bedingte Pi-5-Zuweisung: [Hardware-In
 - Kein Modellrunner unter aktueller RAM-Regel.
 - Alte Angaben von ca. 470-480 GB Systemdisk waren eine fehlerhafte Erkennung und sind verworfen.
 
-### Intel N5109 / Jasper-Lake-Toolserver
+### Intel N5105 / Jasper-Lake-Toolserver
 
 - 8 GB RAM.
 - Rolle: Tool- und Script-Server.
-- Hinweis: Aeltere Quellen/Notizen nennen teils N5105/Jasper; Bjoerns aktuelle Korrektur fuer diese Rolle lautet N5109 ToolServer. Reale CPU-Bezeichnung bei Hardwarezugriff pruefen.
+- Owner-Korrektur 09.12.2026: Unter den 5000er-Rechnern kennt Bjoern nur Jasper Lake N5105; die fruehere N5109-Zuordnung war eine Verwechslung. Tool-/Script-Server ist ein bisheriger Rollenplan, keine live gepruefte CPU oder Freigabe fuer EXO-Modelllast. Coral Dual TPU im M.2-E-Key ist noch zu testen.
 - Kein Modellrunner unter aktueller RAM-Regel.
 
 ### BMAX B6 Pro
@@ -113,12 +113,14 @@ Aktuelle Owner-Bestätigung der Rollen und bedingte Pi-5-Zuweisung: [Hardware-In
 
 ## Netzwerk-Grundtopologie
 
-- FRITZ!Box 1: Mesh-Master / Internet-Gateway.
-- FRITZ!Box 2: Mesh-Repeater / LAN-Bridge.
-- Switch hinter FRITZ!Box 2 fuer feste KI-/Server-Geraete.
-- Feste Server-/KI-Geraete bevorzugt per LAN am Switch.
-- Mobile Geraete laufen primaer ueber WLAN/Mesh.
-- Diese Notiz beschreibt nur die Grundtopologie; alte NanoCluster-/Storage-/Pi400-/Sipeed-Rollen aus der Quelle sind verworfen.
+Stand laut Bjoern am 09.12.2026 bestaetigt, nicht vor Ort live geprueft:
+
+- FRITZ!Box 7690: Mesh-Master, DSL-Modem/Router und DHCP-Server im Heimnetz am 175-Mbit-Anschluss; HP per WLAN daran (aktuelle Owner-Bestaetigung vom 09.12.2026).
+- Heimrouter unter `fritz.box` bzw. `192.168.178.1`: am 27.11.2026 ueber die Weboberflaeche live bestaetigt; die IP am 09.12.2026 von Bjoern erneut bestaetigt, aber nicht erneut live geprueft. **Vor Netzwerkeingriffen Adresse und Zielsystem live pruefen.** Keine Router-Zugangsdaten oder daraus abgeleitete Varianten in Planung/Memory speichern.
+- FRITZ!Box 7490: drahtloser Mesh-Knoten, knapp unter 10 m Luftlinie mit weitgehend freier Sicht/Holztuer zur 7690; keine LAN-Verbindung zwischen den Boxen. NAS per LAN an der 7490.
+- YuLinca G082S: unmanaged Gigabit-Switch auf Standardeinstellungen; SFP bleibt frei. RJ45-Uplink zur 7490 und weitere stationaere Rechner an den acht Ports sind **geplant**, nicht als verkabelt bestaetigt.
+- Verkehr zwischen HP und NAS/7490-Seite passiert die Funkstrecke. Nach Anschluss des Switches koennen Geraete auf der 7490-Seite lokal kabelgebunden kommunizieren; das ist keine bestaetigte aktuelle Verkabelung.
+- Alte NanoCluster-/Storage-/Pi400-/Sipeed-Rollen aus der frueheren Grundtopologie-Quelle sind verworfen.
 
 
 ## Zeitbasis / NTP

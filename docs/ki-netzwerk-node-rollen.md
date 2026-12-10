@@ -44,10 +44,10 @@ Aktuelle Rollenbestätigung vom 2026-10-07: [Hardware-Info KI-Netzwerk](hardware
 
 ### Pi 5 8 GB
 
-- Frühere Rolle: Orchestrator fuer die selbstgebaute Paperclip-Alternative mit eigenem Agentic-Layer. Owner-Korrektur 2026-10-07: Wenn CJ als Company erstellt wird, ist die Rolle des Pi 5 offen.
+- Frühere Rolle: Orchestrator fuer die selbstgebaute Paperclip-Alternative mit eigenem Agentic-Layer. Die bedingte Offenheit vom 2026-10-07 wurde durch Bjoerns Bestätigung vom 09.12.2026 ersetzt: kuenftiger EXO-Cluster-Koordinator/Verwalter (Non-Worker); kein hier nachgewiesener Livebetrieb.
 - Kein Modellrunner, solange das Geraet unter 16 GB RAM bleibt.
 - Umsetzung ist eigene lokale Struktur, nicht Paperclip als Softwarepflicht.
-- Historische mögliche Aufgaben: Orchestrierung, Firmen-/Jobflow-Struktur, Status, Trigger, Queue, Gateway-nahe Funktionen und CJ-CEO-Struktur; unter der genannten Bedingung keine dieser Rollen ohne neue Entscheidung vergeben.
+- Historische mögliche Aufgaben: Orchestrierung, Firmen-/Jobflow-Struktur, Status, Trigger, Queue, Gateway-nahe Funktionen und CJ-CEO-Struktur; daraus keine zusaetzlichen Rollen neben der bestaetigten EXO-Koordination ableiten.
 
 ### Bmax B1 Pro / Gemini Lake N4000
 
@@ -58,11 +58,11 @@ Aktuelle Rollenbestätigung vom 2026-10-07: [Hardware-Info KI-Netzwerk](hardware
 - Kein Modellrunner unter aktueller RAM-Regel.
 - FalkorDB bleibt Bedarfskandidat, kein Startzwang.
 
-### Intel N5109 / Jasper-Lake-Toolserver
+### Intel N5105 / Jasper-Lake-Toolserver
 
 - Rolle: Tool- und Script-Server.
 - 8 GB RAM.
-- Hinweis: Aeltere Quellen/Notizen nennen teils N5105/Jasper; Bjoerns aktuelle Korrektur fuer diese Rolle lautet N5109 ToolServer. Reale CPU-Bezeichnung bei Hardwarezugriff pruefen.
+- Owner-Korrektur 09.12.2026: Unter den 5000er-Rechnern kennt Bjoern nur Jasper Lake N5105; die fruehere N5109-Zuordnung war eine Verwechslung. Reale CPU und Rollenstand bei Hardwarezugriff pruefen; die Coral Dual TPU im M.2-E-Key ist noch ungetestet, keine EXO-Worker-Freigabe daraus ableiten.
 - Kein Modellrunner unter aktueller RAM-Regel.
 - Aufgaben muessen als leichte Dienste, Tools, Bridge, Queue-Hilfen oder andere nicht-inferenzlastige Funktionen geplant werden.
 

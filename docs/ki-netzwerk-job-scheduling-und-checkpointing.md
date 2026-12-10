@@ -78,8 +78,8 @@ Der Orchestrator muss spaeter entscheiden koennen:
 
 - N4000: FalkorDB-Kandidat/-Host fuer Graph-/Vector-nahe Knowledge-/Memory-Aufgaben.
 - RK3588: Hermes-Agent-Instanz ohne Modell-Backend. Die NPU bleibt Pruefkontext, aber dieser Node wird nicht automatisch als Modellrunner geplant.
-- Pi 5: kann als Orchestrator die selbstgebaute Paperclip-Alternative mit eigenem Agentic-Layer tragen.
-- N5109: ToolServer. Aeltere N5105/Jasper-Bezeichnungen aus Quellen muessen gegen den realen Geraetestand geprueft werden; die aktuelle Korrektur setzt die ToolServer-Rolle, nicht eine Modellrunner-Rolle.
+- Pi 5: von Bjoern am 09.12.2026 als kuenftiger EXO-Cluster-Koordinator/Verwalter (Non-Worker) bestaetigt; die fruehere Paperclip-Orchestratorrolle ist kein aktueller Auftrag und kein laufender EXO-Betrieb nachgewiesen.
+- N5105/Jasper Lake: bisheriger ToolServer-Rollenplan; Björn korrigierte am 09.12.2026 die frühere N5109-Angabe als Verwechslung. CPU und Rolle am Gerät prüfen; Coral Dual TPU und EXO-Worker-Eignung sind ungetestet, nicht aus diesem Plan ableiten.
 - Restliche Compute-/Runner-Aufteilung wird spaeter ausgetueftelt und nicht aus dieser Quelle final uebernommen.
 
 ### Worker-Klassen als Planungsmodell
