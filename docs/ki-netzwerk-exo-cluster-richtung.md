@@ -22,7 +22,7 @@ Anstelle von Sub-Agenten für Infrastruktur-Aufgaben wird eine **Bot-Armee** üb
 
 ## Zukünftige Hermes-Installation
 
-Offen: Entweder Umzug dieser Hermes-Installation ins KI-Netzwerk (mehrere Bots machen zweite Hermes-Instanz unnötig) oder HP bleibt und schwere Arbeit wird auf Modellserver ausgelagert, Tools und Datenbanken auf weiteren Rechnern bereitgestellt.
+Festgelegt: Der HP EliteBook bleibt vorerst die einzige Hermes-Instanz. Die Hermes-Installation bleibt auf dem HP; schwere Arbeit, Tools, Datenbanken und unterstützende Dienste werden auf weiteren Rechnern des KI-Netzwerks bereitgestellt. Eine zweite Hermes-Instanz ist nicht vorgesehen.
 
 ## Nicht genutzt
 

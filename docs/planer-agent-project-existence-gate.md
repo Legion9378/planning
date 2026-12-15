@@ -82,7 +82,11 @@ SLMs koennen spaeter optionale Helfer sein fuer:
 
 - Intent-Erkennung,
 - unscharfe Klassifikation,
-- Log-/Pattern-Erkennung.
+- Log-/Pattern-Erkennung,
+- Workstream-Watching ohne große fachliche Entscheidungen,
+- kleine Entscheidungsmodelle als Koordinator innerhalb eines Bot-Gruppenchats.
+
+Ein SLM kann damit den Status eines Workstreams beobachten und einfache Status- oder Ablaufentscheidungen vorbereiten bzw. koordinieren. Große fachliche Entscheidungen bleiben außerhalb dieser Rolle und benötigen weiterhin die dafür vorgesehenen Agenten, Modelle und Review-Gates.
 
 Kein SLM-Training oder SLM-Neubau ist Startvoraussetzung.
 
