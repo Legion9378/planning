@@ -36,6 +36,17 @@
   - Realitaetswechsel-Mechanik angelehnt an `Sliders`, aber ohne Zeitlimit;
   - danach folgen Crossover-Liste, Grundmechanik, Power-Scaling, Ton und Beschraenkungen.
 
+### Globales Stilprofil und Kapitelumfang
+
+- Ein konsistentes Stilprofil gilt fuer den gesamten Story-Bereich: Short Stories, YouTube-Content, das Endlos-Crossover und die Ueberraschungs-Endlos-Serie.
+- Die Stilvorgabe wird aus einem Mix der festgelegten Autoren und Referenzwerke gebildet und durchgaengig auf alle diese Story-Formate angewendet:
+  - Robst: `Harry Crow`, `Proud Parents`
+  - Vimesenthusiast: `A Third Path To The Future`
+  - stargatesg1fan1: `Balancing Realities`, `Beginning A New Path`
+- Das Stilprofil bleibt ueber alle Kapitel und Fassungen hinweg konsistent; kein unbeabsichtigter Stil-Drift und keine ungewollte KI-Eigenstimme.
+- Eine Zielgroesse von 5.000 bis 20.000 Woertern pro Kapitel gilt **nur** fuer die beiden langen Endlos-Geschichten: das Endlos-Crossover und die Ueberraschungs-Endlos-Serie.
+- Fuer Short Stories und YouTube-Content gibt es aus dieser Regel keine feste Kapitelwortzahl; Umfang und Struktur richten sich nach dem jeweiligen Format.
+
 ## 3. Action- und Humor-Regel
 
 - Quelle: Chat-History `chatgpt-jobflow-fur-ki-projekte-2026-05-07T01-52-30-533Z.md`.
