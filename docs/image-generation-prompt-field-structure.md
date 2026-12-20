@@ -76,6 +76,14 @@ Laut Bjoerns Ergaenzung ist **FastSDCPU ebenfalls eine Moeglichkeit**, weil es i
 
 Das ist eine Owner-Einordnung, keine neue Hersteller-/Versions- oder API-Pruefung. Vor Nutzung konkrete Version, CPU-/Modellkompatibilitaet, steuerbare Parameter, API-Vertrag, Ressourcenbedarf und reproduzierbaren Generierungsaufruf testen. Die Einordnung des bisherigen EasyDiffusion-Pfads ist keine neu recherchierte pauschale Aussage ueber alle Versionen oder Erweiterungen.
 
+## Eigener CPU-Bildworkflow
+
+- Der eigene Bildworkflow soll auf **ComfyUI-CPU, Easy Diffusion und FastSDCPU** aufbauen bzw. diese als passende Bedien-/Ausfuehrungswege beruecksichtigen.
+- Als ueberwiegende Modellbasis sind **Stable-Diffusion-1.5-Modelle** vorgesehen.
+- Z-Image Turbo und andere Bildmodelllinien bleiben Hintergrundwissen bzw. spaetere Vergleichskandidaten, nicht die bevorzugte Basis.
+- Die drei Werkzeuge sind keine pauschale Pflicht zur gleichzeitigen Installation. Vor Umsetzung wird geprueft, welcher Weg fuer manuellen Betrieb, API-Steuerung und CPU-Ressourcen jeweils am besten passt.
+- Es bleibt ein eigener, reproduzierbarer Workflow mit kontrollierten Prompts, Seeds und Parametern; keine automatische Pipeline ist vorausgesetzt.
+
 ## Konsistenz statt Pipeline-Zwang
 
 Bjoern braucht nicht zwingend eine automatische Bildpipeline. Ziel ist reproduzierbar gute Bildqualitaet, auch wenn der Prozess komplett manuell bleibt.

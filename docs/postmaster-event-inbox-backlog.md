@@ -5,17 +5,9 @@ Quelle: `/home/work/Archiv_entpackt/KI 2/Chathistory/chatgpt-pi-mono-und-opencla
 
 ## Status
 
-Deferred / ganz ans Ende der Planung.
+**Verworfen / nicht weiterverfolgen.**
 
-## Begruendung
-
-Der Postmaster bringt erst Nutzen, wenn das System sinnvoll auf Meldungen reagieren kann. Vorher produziert er nur strukturierte Meldungen, aber keine handlungsfaehige Infrastruktur.
-
-Prioritaet:
-
-1. Josie / Hermes-Agent lokal stabil und moeglichst fehlerfrei.
-2. KI-Netzwerk grundlegend lauffaehig.
-3. Danach Postmaster / Event-Inbox / Briefing-Schicht.
+Die Idee entstand im alten OpenClaw-/Hermes-VPS-Modell. Mit Conduit als direktem mobilen und Desktop-Interface für Hermes-Agent ist diese separate Postmaster-/Event-Inbox-Schicht nicht mehr erforderlich.
 
 ## Keine Ollama-Bindung
 

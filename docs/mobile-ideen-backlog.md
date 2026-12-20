@@ -46,12 +46,4 @@ Diese Datei sammelt Ideen, die unterwegs schnell notiert wurden. Der Zweck ist W
 - Kurzbeschreibung: Paperclip reicht nicht, weil jeder Jobflow ein eigener Firmenarm unter einem zentralen CEO sein soll.
 - Aktueller Ort: `llm-wiki/kb/hermes-agent-ceo-und-jobflows.md` und `planning/docs/ki-netzwerk-interface-kandidaten.md`.
 
-## Spaeter / ganz hinten
 
-### Morning-Call-iOS-App-Integration
-
-- Zielbereich: iOS-App / Mobile Workflow / Tool-/Skill-Idee fuer Bjoerns private KI.
-- Quelle: Chat-History `chatgpt-integration-von-morning-call-2026-05-07T02-22-40-592Z.md`.
-- Status: geparkt, ganz ans Ende der Planungen; Grundidee relevant, Durchfuehrung noch nicht ausreichend ausgearbeitet.
-- Kurzbeschreibung: Die Datei beginnt mit der Idee, die Funktion der iOS-App Morning Call als Tool/Skill fuer Bjoerns private KI nutzbar zu machen. Der sichtbare spaetere Exportteil driftet zu MP3Pro/Audio-Historie; fuer die Planung zaehlt die MorningCall-Grundidee, nicht der spaetere Smalltalk.
-- Naechster Schritt: erst spaeter konkret klaeren, welche MorningCall-Funktion nachgebaut oder angebunden werden soll: Tagesstart-Briefing, Wecker/Reminder, Routine-Trigger, Kalender-/Aufgaben-Kontext, Audioausgabe, Push/Notification oder Sprachdialog. Danach pruefen, ob die Umsetzung besser ueber iOS Kurzbefehle, Kalender/Reminder, Webhook, Hermes-Web/PWA, native iOS-App oder Hermes-Tool/Skill erfolgt.
