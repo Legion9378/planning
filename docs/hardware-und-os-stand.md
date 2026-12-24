@@ -17,30 +17,22 @@ Aktuelle Owner-Bestätigung der Rollen und bedingte Pi-5-Zuweisung: [Hardware-In
 - Aktuelle Systemplatte: externe USB-HDD mit 2 TB.
 - Calibre muss wieder installiert werden; Nutzung erfolgt als GUI-Tool.
 
-### Pi 4 Webserver
+### Pi 4 Gitea-Server
 
-- Rolle: Webserver.
-- Owner-Review 2026-10-07: WordPress-basierte Website weiterhin geplant; Gitea kann eventuell wieder auftauchen; Nextcloud nur „vielleicht“, nicht gesetzt. „GTA“ wurde mit Björn ausdrücklich als Gitea geklärt.
-- Öffentliche Erreichbarkeit/`watcion.eu`: bisherige offene Planung, in diesem Review keine neue Festlegung. Der ältere Hinweis auf einen damals ausstehenden Funnel-Test ist historisch, kein aktueller technischer Zustandsnachweis; privaten Dashboard-/Conduit-Zugang davon trennen.
+- Rolle: physischer Gitea-Server.
+- YunoHost ist ausschließlich für den Webserver vorgesehen und läuft auf einer anderen Maschine.
+- Öffentliche Erreichbarkeit/`watcion.eu`: bisherige offene Webserver-Planung; privaten Dashboard-/Conduit-Zugang davon trennen.
 - Keine KI-Instanz.
 
-### Zweiter Pi 4 NAS
+### Früherer NAS-Pi-4
 
-- Hostname: `nas-pi`.
-- Admin/User fuer Setup: `nas`.
-- Rolle: NAS, OMV-basiert.
-- Review 2026-10-07: Björn bestätigt `nas-pi` als gebooteten Teil des betreuten Netzwerks; außer der Systemdisk sind noch keine Datenträger angeschlossen. Das ist Owner-Auskunft, kein neuer SSH-/Live-Check.
-- Frühere Installation von OMV8 + OMV-Extras ist im Betriebs-Skill `local-agent-service-operations` dokumentiert; aktuelle Paket-/Dienstversionen vor Eingriffen live prüfen.
-- Josies Auftrag umfasst Einrichtung, Pflege und Wartung als Netzwerk- und Systemadmin. Das ist keine pauschale Freigabe destruktiver Storage-, sicherheitskritischer oder produktionsrelevanter Änderungen.
-- Soll spaeter USB-Festplatten zusammenfassen und fuer bestimmte Aufgaben/Freigaben bereitstellen.
-- Keine aktive KI-Rolle.
-- Passwoerter werden nicht in Planning/KB dokumentiert.
-- Datenplatten, Pools und Freigaben erst nach Anschluss, eindeutiger Datenträgeridentifikation und abgestimmtem Storage-Plan einrichten; die Systemdisk nicht als verfügbare Datenplatte behandeln.
+- Die frühere NAS-Rolle des Raspberry Pi 4 ist überholt; dieser Pi 4 ist nun als Gitea-Server vorgesehen.
+- Frühere `nas-pi`-/OMV-/Storage-Notizen sind daher nicht automatisch aktueller Gerätestand.
 
 ### RK3588-Rechner
 
 - 8 GB RAM.
-- Rolle: eigene Hermes-Agent-Instanz für CJ, ohne Modell-Backend.
+- Rolle: späterer Modellserver, Toolserver oder spezialisierter Infrastrukturknoten; keine eigene Hermes-Instanz.
 - Ubuntu 22.04 bleibt installiert.
 - Grund: vorinstallierte und zusätzlich installierte Tools für die Rockchip-NPU.
 - NPU bleibt Prüfkontext für Spezialaufgaben, keine gesetzte LLM-Beschleunigung.

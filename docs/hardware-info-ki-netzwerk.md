@@ -12,19 +12,18 @@ Eine bestätigte Rolle ist keine Behauptung, dass das Gerät eingerichtet, errei
 
 | Gerät | Rolle / Planungsstand | Einschränkung |
 | --- | --- | --- |
-| Pi 4 Webserver | Webserver | Rolle bestätigt; Dienste und Erreichbarkeit hier nicht neu geprüft. |
-| Zweiter Pi 4 / `nas-pi` | NAS; Adminuser `nas` | Frühere OMV8-/OMV-Extras-Installation im Betriebs-Skill dokumentiert. Laut Björn gebootet; ausschließlich Systemdisk angeschlossen, zusätzliche Datenplatten fehlen noch. |
-| RK3588 | Eigene Hermes-Agent-Instanz für CJ | Kein allgemeines Modell-Backend auf diesem Node aus der Rolle ableiten. |
+| Pi 4 | Physischer Gitea-Server | Nicht der YunoHost-Webserver; Gitea läuft auf einer anderen Maschine. Dienste und Erreichbarkeit hier nicht neu geprüft. |
+| RK3588 | Späterer Modell-/Tool-/Infrastrukturserver | Keine eigene Hermes-Instanz; keine konkrete Modellrolle oder produktive Einrichtung daraus ableiten. |
 | Pi 5 / 8 GB | EXO-Cluster-Koordinator / Verwalter, kein Modell-Worker | Rolle am 09.12.2026 von Björn bestätigt; **keine Behauptung, dass EXO auf dem Pi bereits eingerichtet oder in Betrieb ist**. Die frühere bedingte Offenheit der Pi-5-Rolle ist damit überholt. Nicht für Audio-Workloads vorgesehen. Der PCIe-Anschluss ist durch ein Dual-NVMe-Board belegt; PCIe-HAT-/Beschleunigeroptionen daher nicht als frei verfügbar annehmen. |
 | BMAX B1 Pro / Gemini Lake N4000 | FalkorDB bei Bedarf | Bedarfs-/Planungskandidat, kein Installationszwang oder Nachweis eines laufenden FalkorDB-Dienstes. |
 | Jasper Lake N5105 / Toolserver | Tool-/Script-Server als bisheriger Rollenplan | Björn kennt unter den 5000er-Rechnern nur den N5105; die ältere N5109-Angabe ist eine Verwechslung. Konkrete CPU und Rolle bei Zugriff prüfen; EXO-/Coral-Testkontext ist noch keine Worker-Freigabe. |
-| BMAX B6 Pro | Rolle offen | ComfyUI-CPU ist nur eine Möglichkeit, kein beschlossener Auftrag. |
+|| BMAX B6 Pro | Exo-Node | Im Besitz von Björn; Exo-Rolle geplant, aber keine Behauptung eines bereits eingerichteten oder laufenden Exo-Dienstes. |
 | Mac Mini | Semi-autonomer Coder | Kein NAS; eigenes Scheduling und eventuell OpenCode sind Planungsbestandteile, keine hier nachgewiesene Umsetzung. |
 | NUC und Ryzen | Modellserver | Laut Björns älterer Angabe ist der NUC mit einem i3-8109U ausgestattet; keine aktuelle Live-Prüfung dieses Geräts. Modelle, Runtime und Kapazität anhand der realen Geräte prüfen; kein neu bestätigter Inferenz-/Betriebsnachweis. |
 
 ## Administration und physische Ausstattung
 
-- Josie ist als Netzwerk-/Systemadmin mit Einrichtung, Pflege und Wartung beauftragt; `nas-pi` gehört ausdrücklich zum Netzwerk.
+- Josie ist als Netzwerk-/Systemadmin mit Einrichtung, Pflege und Wartung beauftragt; der Pi-4-Gitea-Server gehört ausdrücklich zum Netzwerk.
 - Außer Laptop und mobilen Geräten sind keine zusätzlichen Bildschirme/Tastaturen für die übrigen Rechner vorhanden: SSH/headless-first und real verfügbaren Recovery-Weg prüfen.
 - Adminauftrag ersetzt nicht die konkrete Freigabe destruktiver, sicherheitskritischer oder produktionsrelevanter Änderungen.
 - Für NAS-Datenplatten zuerst Anschluss, Modell/Seriennummer/Größe und Storage-Plan klären; Systemdisk nicht als freie Datenplatte behandeln.

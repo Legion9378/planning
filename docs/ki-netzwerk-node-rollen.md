@@ -20,26 +20,27 @@ Aktuelle Rollenbestätigung vom 2026-10-07: [Hardware-Info KI-Netzwerk](hardware
 
 ## Aktuelle Node-Rollen
 
-### Pi 4 Webserver
+### Pi 4 Gitea-Server
 
-- Rolle: Webserver.
-- Soll perspektivisch Self-Hosted-Dienste tragen, soweit das Webserver-Konzept/funnelbasierte Erreichbarkeit passt.
-- Owner-Review 2026-10-07: WordPress weiterhin geplant; Gitea eventuell wieder als Kandidat; Nextcloud nur „vielleicht“, nicht als gesetzter Dienst. Keine Installation oder öffentliche Freigabe aus dieser Einordnung ableiten.
+- Rolle: physischer Gitea-Server.
+- Der Pi 4 ist nicht der YunoHost-Webserver; YunoHost bleibt für den Webserver getrennt vorgesehen.
+- WordPress/Website und Gitea werden nicht als derselbe Dienstknoten behandelt.
 - Keine KI-Instanz.
 
-### Zweiter Pi 4 NAS
+### NAS-Rolle
 
-- Rolle: NAS, voraussichtlich OMV-basiert.
+- Die frühere Planung, einen Raspberry Pi 4 als NAS zu verwenden, ist überholt.
+- NAS/Storage bleibt eine separate spätere Infrastrukturfrage; vorhandene `nas-pi`-Notizen sind gegen den aktuellen Besitzer-/Rollenstand zu prüfen.
 - Keine aktive KI-Rolle.
 - Keine Delegations-/Worker-Rolle aus fruehen LocalAI-Planungen uebernehmen.
 
 ### RK3588-Rechner
 
-- Rolle: eigene Hermes-Agent-Instanz fuer CJ, ohne Modell-Backend.
+- Rolle: späterer Modellserver, Toolserver oder spezialisierter Infrastrukturknoten; keine eigene Hermes-Instanz.
 - 8 GB RAM.
 - Bleibt auf Ubuntu 22.04 wegen Rockchip-NPU-Tools.
 - NPU ist ein Pruefkontext fuer Spezialaufgaben, aber keine gesetzte LLM-/RWKV-/RNN-Beschleunigung.
-- Die fruehere VPS/OpenClaw-Rolle wird nicht als VPS-Abhaengigkeit gelesen: CJ bekommt hier eine eigene Hermes-Agent-Instanz.
+- Die fruehere VPS/OpenClaw-Rolle wird nicht als aktuelle Zielarchitektur gelesen. Es gibt nur eine Hermes-Installation auf dem HP mit Josie als aktivem Profil.
 - Nicht automatisch als Lightweight-Modellrunner planen; Modell-Backends laufen spaeter auf separat geeigneten Runner-/Compute-Nodes.
 
 ### Pi 5 8 GB
